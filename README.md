@@ -14,4 +14,4 @@ The project is developed as a part of agile practical assignment to understand c
 
 ##Branching Strategy
 -main stable code
--feature branches: individual features
+-feature branches: individual features.

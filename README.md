@@ -1,4 +1,3 @@
-# Agile_team_project
 # Agile Team Mini Project
 ##Project Description
 The project is developed as a part of agile practical assignment to understand collabration and version control.
